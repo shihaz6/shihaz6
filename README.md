@@ -4,7 +4,7 @@
 
 **Aspiring Inference Engineer** · AI Systems · Backend · LLM Infrastructure
 
-BSc (Hons) IT, specialising in AI @ SLIIT · Founder of AlchemyX Global · Colombo, Sri Lanka
+BSc (Hons) IT, specialising in AI @ SLIIT · Co-Founder of AlchemyX Global · Colombo, Sri Lanka
 
 <a href="https://shihaz.dev/">Portfolio</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/shihaz-shaheem-024679242/">LinkedIn</a> &nbsp;·&nbsp;
