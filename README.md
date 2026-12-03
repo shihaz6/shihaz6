@@ -19,13 +19,6 @@
 <a href="mailto:theshihaz6@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="44" height="44" alt="Email" /></a>&nbsp;
 <a href="https://github.com/shihaz6" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" /></a>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=shihaz6&label=%F0%9F%91%81%EF%B8%8F%20PROFILE%20VIEWS&color=C87533&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/shihaz6?tab=followers"><img src="https://img.shields.io/github/followers/shihaz6?label=FOLLOWERS&logo=github&logoColor=white&style=for-the-badge&color=C87533&labelColor=1a1410" alt="Followers" /></a>
-<a href="https://github.com/shihaz6?tab=repositories"><img src="https://img.shields.io/github/stars/shihaz6?affiliations=OWNER&label=%E2%AD%90%20STARS&style=for-the-badge&color=C87533&labelColor=1a1410" alt="Stars" /></a>
-<a href="mailto:theshihaz6@gmail.com"><img src="https://img.shields.io/badge/%F0%9F%92%BC%20OPEN%20TO-INTERNSHIPS%20%26%20COLLABS-2ea043?style=for-the-badge&labelColor=1a1410" alt="Open to work" /></a>
-
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
