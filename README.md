@@ -3,7 +3,7 @@
 
 <a href="https://shihaz.dev/"><img src="https://shihaz.dev/apple-touch-icon.png" width="96" height="96" alt="SS logo" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF8A4C&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Co-Founder%20%40%20AlchemyX%20Global&descSize=17&descAlignY=58" alt="Shihaz Shaheem, AI Engineer and Co-Founder at AlchemyX Global" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF8A4C&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Co-Founder%20%40%20AlchemyX%20Global&descSize=17&descAlignY=58" alt="Shihaz Shaheem, AI Engineer, CEO and Co-Founder at AlchemyX Global" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF8A4C&center=true&vCenter=true&width=600&lines=Building+AI+systems+for+real+problems;RAG+%7C+Agentic+workflows+%7C+Backends;Where+AI+Meets+Business" alt="Typing animation" />
 
