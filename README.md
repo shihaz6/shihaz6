@@ -1,13 +1,18 @@
 <!-- shihaz6/profile README -->
 <div align="center">
 
+<a href="https://shihaz.dev/"><img src="https://shihaz.dev/apple-touch-icon.png" width="96" height="96" alt="SS logo" /></a>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF8A4C&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Co-Founder%20%40%20AlchemyX%20Global&descSize=17&descAlignY=58" alt="Shihaz Shaheem, AI Engineer and Co-Founder at AlchemyX Global" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF8A4C&center=true&vCenter=true&width=600&lines=Building+AI+systems+for+real+problems;RAG+%7C+Agentic+workflows+%7C+Backends;Where+AI+Meets+Business" alt="Typing animation" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shihaz.dev-FF8A4C?style=for-the-badge&logo=safari&logoColor=white)](https://shihaz.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shihaz-shaheem-024679242/)
-[![Email](https://img.shields.io/badge/Email-Contact-1A1A1A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theshihaz6@gmail.com)
+<p>
+<a href="https://shihaz.dev/"><img src="https://shihaz.dev/apple-touch-icon.png" width="48" height="48" alt="Portfolio" title="Portfolio" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/shihaz-shaheem-024679242/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="mailto:theshihaz6@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Email" title="Email" /></a>
+</p>
+
 ![Profile views](https://komarev.com/ghpvc/?username=shihaz6&style=for-the-badge&color=FF8A4C)
 
 </div>
