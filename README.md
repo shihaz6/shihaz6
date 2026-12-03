@@ -1,59 +1,92 @@
+<!-- shihaz6/profile README -->
+
 <div align="center">
 
-# Shihaz Shaheem
+# Hi, I'm Shihaz Shaheem
 
-**Aspiring Inference Engineer**<br>
-AI Systems · Backend · LLM Infrastructure
+**Aspiring Inference Engineer** · AI Systems · Backend · LLM Infrastructure
 
-BSc (Hons) IT, specialising in AI at SLIIT · Co-Founder, AlchemyX Global · Colombo, Sri Lanka
-
-[Portfolio](https://shihaz.dev/) · [LinkedIn](https://www.linkedin.com/in/shihaz-shaheem-024679242/) · [HackerRank](https://www.hackerrank.com/profile/theshihaz6) · [Email](mailto:theshihaz6@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shihaz.dev-0A66C2?style=for-the-badge&logo=safari&logoColor=white)](https://shihaz.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shihaz-shaheem-024679242/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theshihaz6@gmail.com)
 
 </div>
 
 ---
 
-## About
+## 🧑‍💻 Shihaz · GitHub dashboard
 
-I build retrieval and agent systems, Spring Boot backends, and AI that runs on real hardware. My work sits between research and engineering, and I try to ship things that are both rigorous and refined. I'm steering toward **inference**: making models fast, cheap and reliable to serve.
+<table>
+<tr>
+<td width="38%" valign="top">
 
-## Now
+### Profile
 
-- 🏗️ Building **AlchemyX Global**, putting retrieval, agents and automation to work in real businesses. Current product: **Catalyst**, an AI WhatsApp front desk for tuition classes
-- ⚙️ Learning **LLM serving and optimization**: batching, quantization, latency profiling
-- 🎓 Studying AI at SLIIT. Dean's List in Year 1 Semester 1, now in Year 2
+- 📍 Colombo, Sri Lanka
+- 🎓 BSc (Hons) IT — AI specialisation at SLIIT
+- 🏗️ Co-Founder, AlchemyX Global
+- 📫 theshihaz6@gmail.com
+- 🌐 [shihaz.dev](https://shihaz.dev)
 
-## Selected work
+### Focus
 
-| Project | What it is | Stack |
+- Retrieval-Augmented Generation
+- LLM serving and optimization
+- Agentic systems
+- Spring Boot backends
+- AI on real hardware
+
+### Toolbox
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</td>
+<td width="62%" valign="top">
+
+### GitHub activity
+
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shihaz6&theme=github_dark)
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shihaz6&theme=github_dark)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shihaz6&theme=github_dark)
+
+### Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=shihaz6&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Selected projects
+
+| Project | What it does | Stack |
 |---|---|---|
-| **AlchemAI** | Agentic RAG with hybrid retrieval, reranking, conflict adjudication and validated citations | Python, Chroma, BM25, Voyage AI, OpenRouter, Streamlit |
-| **ParkPulse** | Real-time parking platform with JWT auth, QR passes and an AI assistant. *Certificate of Excellence, SLIIT* | Spring Boot, React, TypeScript, MySQL |
-| **Rice Leaf Disease CNN** | Leakage-audited image classifier with Grad-CAM explanations | TensorFlow, Keras |
-| **Voice POS Order Entry** | Spoken orders to POS, verified with a reranker | Python, browser extension |
-| **Voyara** | Team-built booking platform, which I led | Backend, AI |
-| **Home Automation** | ESP32 to cloud dashboard with Telegram alerts | ESP32, MQTT |
+| [AlchemAI](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval, reranking and validated citations | Python, RAG, Streamlit |
+| [ParkPulse](https://github.com/shihaz6/ParkPulse_16) | Parking platform with JWT auth, QR passes and an AI assistant | Spring Boot, React, MySQL |
+| [Custom CNN](https://github.com/shihaz6/Custom_CNN) | Leakage-audited rice disease classifier with Grad-CAM | TensorFlow, Keras |
+| [TransMute](https://github.com/shihaz6/TransMute) | TypeScript project for AI-assisted workflows | TypeScript |
+| [Voyara](https://github.com/shihaz6/Voyara-B3G1-03) | Team-built booking and tour guide platform | TypeScript, AI |
+| [Monopoly LK](https://github.com/shihaz6/Monopoly-LK) | Sri Lankan-themed Monopoly-style game | Java |
 
-## Toolbox
-
-**Languages**&nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**Backend & Web**&nbsp;
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**ML & Tooling**&nbsp;
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-## Let's talk
-
-Internships, collaborations, or a question about any project: **theshihaz6@gmail.com**. I usually reply within a couple of days.
+---
 
 <div align="center">
-<sub><i>"The difference is... I'm not mid."</i></sub>
+
+## 🤝 Let's build
+
+Open to internships, collaborations, research, and interesting engineering problems.
+
+**theshihaz6@gmail.com**
+
+<sub><i>“The difference is… I'm not mid.”</i></sub>
+
 </div>
