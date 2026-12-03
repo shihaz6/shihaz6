@@ -46,10 +46,10 @@ const shihaz = {
 <td width="45%" valign="top">
 
 ###  Right now
-- 🚀 Launching **Catalyst** with AlchemyX Global
-- 🧠 Going deeper on **retrieval, reranking and evals**
-- 🏗️ Designing modular owner tools for SMEs
-- 🤝 Open to **internships, research and collabs**
+-  Launching **Catalyst** with AlchemyX Global
+-  Going deeper on **retrieval, reranking and evals**
+-  Designing modular owner tools for SMEs
+-  Open to **research and collabs**
 
 </td>
 </tr>
@@ -77,7 +77,7 @@ const shihaz = {
 
 | | Project | What it does | Highlights | Stack |
 |:-:|---|---|---|---|
-| 💬 | **Catalyst** · AlchemyX | AI WhatsApp front desk for tutors & tuition classes | Answers student enquiries on WhatsApp | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="26" height="26" alt="Node.js" title="Node.js" /> <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="26" height="26" alt="WhatsApp" title="WhatsApp Cloud API" /> |
+| 💬 | **Catalyst** · AlchemyX | AI WhatsApp front desk for businesses | Answers enquiries on WhatsApp | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="26" height="26" alt="Node.js" title="Node.js" /> <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="26" height="26" alt="WhatsApp" title="WhatsApp Cloud API" /> |
 | 🔎 | [**AlchemAI**](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval & reranking | Validated citations, no hallucinated sources | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="26" height="26" alt="Python" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="26" height="26" alt="Streamlit" title="Streamlit" /> |
 | 🌾 | [**Rice Disease CNN**](https://github.com/shihaz6/Custom_CNN) | CNN built from scratch | **98.68%** held-out accuracy · leakage-aware split · Grad-CAM | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="26" height="26" alt="TensorFlow" title="TensorFlow" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="26" height="26" alt="Keras" title="Keras" /> |
 | 🅿️ | [**ParkPulse**](https://github.com/shihaz6/ParkPulse_16) *(team)* | Parking platform | JWT auth · QR passes · AI assistant | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="26" height="26" alt="Spring Boot" title="Spring Boot" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="26" height="26" alt="React" title="React" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="26" height="26" alt="MySQL" title="MySQL" /> |
