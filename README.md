@@ -5,7 +5,7 @@
   <img src="https://shihaz.dev/apple-touch-icon.png" width="84" alt="SS logo" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:C87533&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20CEO%20%26%20Co-Founder%20%40%20AlchemyX%20Global&descSize=17&descAlignY=58" width="100%" alt="Shihaz Shaheem, AI Engineer, CEO and Co-Founder at AlchemyX Global" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:C87533&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20CEO%20and%20Co-Founder%20at%20AlchemyX%20Global&descSize=17&descAlignY=58" width="100%" alt="Shihaz Shaheem, AI Engineer, CEO and Co-Founder at AlchemyX Global" />
 
 <a href="https://shihaz.dev">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=C87533&center=true&vCenter=true&width=620&lines=Where+AI+Meets+Business;Building+agentic+systems+that+ship;RAG+%E2%80%A2+LLM+serving+%E2%80%A2+automation;Turning+client+pain+points+into+AI+products" alt="Typing animation" />
@@ -13,11 +13,11 @@
 
 <br/>
 
-<!-- Social badges -->
-<a href="https://shihaz.dev"><img src="https://img.shields.io/badge/Portfolio-shihaz.dev-C87533?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1a1410" /></a>
-<a href="https://www.linkedin.com/in/shihaz-shaheem-024679242/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1410" /></a>
-<a href="mailto:theshihaz6@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1410" /></a>
-<img src="https://img.shields.io/badge/AlchemyX-Global-C87533?style=for-the-badge&logo=openai&logoColor=white&labelColor=1a1410" />
+<!-- Socials -->
+<a href="https://shihaz.dev" title="Portfolio"><img src="https://shihaz.dev/apple-touch-icon.png" width="44" height="44" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/shihaz-shaheem-024679242/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="44" height="44" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:theshihaz6@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" width="44" height="44" alt="Email" /></a>&nbsp;
+<a href="https://github.com/shihaz6" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" /></a>
 
 <br/>
 
@@ -67,18 +67,14 @@ const shihaz = {
 <div align="center">
 
 **Languages & frameworks**<br/>
-<img src="https://skillicons.dev/icons?i=python,java,ts,nodejs,spring,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,ts,nodejs,spring,react&theme=dark" height="48" />
 
 **AI / ML**<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/WhatsApp%20Cloud%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="40" height="40" alt="Keras" title="Keras" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="40" height="40" alt="Streamlit" title="Streamlit" />&nbsp;<img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" height="40" alt="WhatsApp Cloud API" title="WhatsApp Cloud API" />
 
 **Data & infra**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,docker,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,docker,git,github&theme=dark" height="48" />
 
 </div>
 
@@ -87,11 +83,11 @@ const shihaz = {
 
 | | Project | What it does | Highlights | Stack |
 |:-:|---|---|---|---|
-| 💬 | **Catalyst** · AlchemyX | AI WhatsApp front desk for tutors & tuition classes | Answers student enquiries on WhatsApp | ![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![WA](https://img.shields.io/badge/-WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white) |
-| 🔎 | [**AlchemAI**](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval & reranking | Validated citations, no hallucinated sources | ![Py](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ST](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| 🌾 | [**Rice Disease CNN**](https://github.com/shihaz6/Custom_CNN) | CNN built from scratch | **98.68%** held-out accuracy · leakage-aware split · Grad-CAM | ![TF](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) |
-| 🅿️ | [**ParkPulse**](https://github.com/shihaz6/ParkPulse_16) *(team)* | Parking platform | JWT auth · QR passes · AI assistant | ![Spring](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) |
-| ✈️ | [**Voyara**](https://github.com/shihaz6/Voyara-B3G1-03) *(team)* | Tour guide app | I built accommodation, AI chat, login & email verification | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 💬 | **Catalyst** · AlchemyX | AI WhatsApp front desk for tutors & tuition classes | Answers student enquiries on WhatsApp | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="26" height="26" alt="Node.js" title="Node.js" /> <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="26" height="26" alt="WhatsApp" title="WhatsApp Cloud API" /> |
+| 🔎 | [**AlchemAI**](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval & reranking | Validated citations, no hallucinated sources | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="26" height="26" alt="Python" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="26" height="26" alt="Streamlit" title="Streamlit" /> |
+| 🌾 | [**Rice Disease CNN**](https://github.com/shihaz6/Custom_CNN) | CNN built from scratch | **98.68%** held-out accuracy · leakage-aware split · Grad-CAM | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" width="26" height="26" alt="TensorFlow" title="TensorFlow" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="26" height="26" alt="Keras" title="Keras" /> |
+| 🅿️ | [**ParkPulse**](https://github.com/shihaz6/ParkPulse_16) *(team)* | Parking platform | JWT auth · QR passes · AI assistant | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="26" height="26" alt="Spring Boot" title="Spring Boot" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="26" height="26" alt="React" title="React" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="26" height="26" alt="MySQL" title="MySQL" /> |
+| ✈️ | [**Voyara**](https://github.com/shihaz6/Voyara-B3G1-03) *(team)* | Tour guide app | I built accommodation, AI chat, login & email verification | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="26" height="26" alt="TypeScript" title="TypeScript" /> |
 
 <details>
 <summary><b>🔬 Deep dive: how AlchemAI avoids hallucinated citations</b></summary>
