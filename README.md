@@ -24,7 +24,7 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 <!-- ===== ABOUT ===== -->
-## 🧑‍💻 About me
+##  About me
 
 <table>
 <tr>
@@ -38,14 +38,14 @@ const shihaz = {
   exploring:  ["Agentic RAG", "LLM serving & optimisation", "AI automation"],
   shipping:   "Catalyst — an AI WhatsApp front desk for tutors",
   askMeAbout: ["RAG pipelines", "WhatsApp bots", "turning ideas into products"],
-  funFact:    "I run a company and a batch-rep inbox at the same time 😅",
+  funFact:    "I run a company and a batch-rep inbox at the same time ",
 };
 ```
 
 </td>
 <td width="45%" valign="top">
 
-### ⚡ Right now
+###  Right now
 - 🚀 Launching **Catalyst** with AlchemyX Global
 - 🧠 Going deeper on **retrieval, reranking and evals**
 - 🏗️ Designing modular owner tools for SMEs
@@ -56,7 +56,7 @@ const shihaz = {
 </table>
 
 <!-- ===== TOOLBOX ===== -->
-## 🛠️ Toolbox
+##  Toolbox
 
 <div align="center">
 
@@ -73,7 +73,7 @@ const shihaz = {
 </div>
 
 <!-- ===== FEATURED WORK ===== -->
-## 🚀 Featured work
+##  Featured work
 
 | | Project | What it does | Highlights | Stack |
 |:-:|---|---|---|---|
@@ -84,7 +84,7 @@ const shihaz = {
 | ✈️ | [**Voyara**](https://github.com/shihaz6/Voyara-B3G1-03) *(team)* | Tour guide app | I built accommodation, AI chat, login & email verification | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="26" height="26" alt="TypeScript" title="TypeScript" /> |
 
 <details>
-<summary><b>🔬 Deep dive: how AlchemAI avoids hallucinated citations</b></summary>
+<summary><b> Deep dive: how AlchemAI avoids hallucinated citations</b></summary>
 <br/>
 
 ```mermaid
@@ -104,7 +104,7 @@ flowchart LR
 </details>
 
 <!-- ===== STATS ===== -->
-## 📊 GitHub stats
+##  GitHub stats
 
 <div align="center">
 
@@ -123,7 +123,7 @@ flowchart LR
 </div>
 
 <!-- ===== CTA + FOOTER ===== -->
-## 🤝 Let's build
+##  Let's build
 
 <div align="center">
 
