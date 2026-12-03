@@ -1,92 +1,64 @@
 <!-- shihaz6/profile README -->
-
 <div align="center">
 
-# Hi, I'm Shihaz Shaheem
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF8A4C&height=210&section=header&text=Shihaz%20Shaheem&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Co-Founder%20%40%20AlchemyX%20Global&descSize=17&descAlignY=58" alt="Shihaz Shaheem, AI Engineer and Co-Founder at AlchemyX Global" />
 
-**Aspiring Inference Engineer** · AI Systems · Backend · LLM Infrastructure
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF8A4C&center=true&vCenter=true&width=600&lines=Building+AI+systems+for+real+problems;RAG+%7C+Agentic+workflows+%7C+Backends;Where+AI+Meets+Business" alt="Typing animation" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shihaz.dev-0A66C2?style=for-the-badge&logo=safari&logoColor=white)](https://shihaz.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shihaz-shaheem-024679242/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theshihaz6@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shihaz.dev-FF8A4C?style=for-the-badge&logo=safari&logoColor=white)](https://shihaz.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shihaz-shaheem-024679242/)
+[![Email](https://img.shields.io/badge/Email-Contact-1A1A1A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theshihaz6@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=shihaz6&style=for-the-badge&color=FF8A4C)
 
 </div>
 
----
+## 🧑‍💻 About me
 
-## 🧑‍💻 Shihaz · GitHub dashboard
-
-<table>
-<tr>
-<td width="38%" valign="top">
-
-### Profile
-
+- 🎓 BSc (Hons) IT, AI specialisation at SLIIT
+- 🏗️ Co-Founder of **AlchemyX Global**: *Where AI Meets Business*
+- 🔭 Exploring RAG, LLM serving and optimization, and agentic systems
 - 📍 Colombo, Sri Lanka
-- 🎓 BSc (Hons) IT — AI specialisation at SLIIT
-- 🏗️ Co-Founder, AlchemyX Global
-- 📫 theshihaz6@gmail.com
-- 🌐 [shihaz.dev](https://shihaz.dev)
 
-### Focus
-
-- Retrieval-Augmented Generation
-- LLM serving and optimization
-- Agentic systems
-- Spring Boot backends
-- AI on real hardware
-
-### Toolbox
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</td>
-<td width="62%" valign="top">
-
-### GitHub activity
-
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shihaz6&theme=github_dark)
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shihaz6&theme=github_dark)
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shihaz6&theme=github_dark)
-
-### Streak
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=shihaz6&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Selected projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [AlchemAI](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval, reranking and validated citations | Python, RAG, Streamlit |
-| [ParkPulse](https://github.com/shihaz6/ParkPulse_16) | Parking platform with JWT auth, QR passes and an AI assistant | Spring Boot, React, MySQL |
-| [Custom CNN](https://github.com/shihaz6/Custom_CNN) | Leakage-audited rice disease classifier with Grad-CAM | TensorFlow, Keras |
-| [TransMute](https://github.com/shihaz6/TransMute) | TypeScript project for AI-assisted workflows | TypeScript |
-| [Voyara](https://github.com/shihaz6/Voyara-B3G1-03) | Team-built booking and tour guide platform | TypeScript, AI |
-| [Monopoly LK](https://github.com/shihaz6/Monopoly-LK) | Sri Lankan-themed Monopoly-style game | Java |
-
----
+## 🛠️ Toolbox
 
 <div align="center">
 
+<img src="https://skillicons.dev/icons?i=python,java,ts,nodejs,spring,react,tensorflow,mysql,docker" alt="Python, Java, TypeScript, Node.js, Spring Boot, React, TensorFlow, MySQL, Docker" />
+
+</div>
+
+## 🚀 Featured work
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Catalyst** · AlchemyX | AI WhatsApp front desk for tutors and tuition classes | Node.js, LLMs, WhatsApp Cloud API |
+| [**AlchemAI**](https://github.com/shihaz6/AlchemyX-AlchemAI) | Agentic RAG with hybrid retrieval, reranking and validated citations | Python, Streamlit |
+| [**Rice Disease CNN**](https://github.com/shihaz6/Custom_CNN) | Built from scratch: 98.68% held-out test accuracy, leakage-aware split, Grad-CAM | TensorFlow, Keras |
+| [**ParkPulse**](https://github.com/shihaz6/ParkPulse_16) | Team project: parking platform with JWT auth, QR passes and an AI assistant | Spring Boot, React, MySQL |
+| [**Voyara**](https://github.com/shihaz6/Voyara-B3G1-03) | Team project: I built accommodation, AI chat, login and email verification | TypeScript, AI |
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shihaz6&theme=github_dark" alt="Contribution summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shihaz6&theme=github_dark" alt="Languages by repository" />
+<img src="https://streak-stats.demolab.com?user=shihaz6&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shihaz6/shihaz6/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/output/snake.svg" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
 ## 🤝 Let's build
 
-Open to internships, collaborations, research, and interesting engineering problems.
+<div align="center">
 
-**theshihaz6@gmail.com**
+Open to internships, collaborations, research and interesting engineering problems.
 
-<sub><i>“The difference is… I'm not mid.”</i></sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,100:FF8A4C&height=110&section=footer" alt="" />
 
 </div>
