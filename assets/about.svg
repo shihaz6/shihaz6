@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15110d"/><stop offset="1" stop-color="#1d1610"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C87533" stop-opacity="0"/><stop offset="0.5" stop-color="#C87533" stop-opacity="0.8"/><stop offset="1" stop-color="#C87533" stop-opacity="0"/></linearGradient>
+  <clipPath id="card"><rect x="0.5" y="0.5" width="819" height="299" rx="14"/></clipPath>
+</defs>
+<style>@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.cursor{animation:blink 1.1s steps(1) infinite}</style>
+<g clip-path="url(#card)">
+  <rect width="820" height="300" fill="url(#bg)"/>
+  <rect width="820" height="40" fill="#1a140f"/>
+  <rect y="39" width="820" height="1" fill="#3a2a1c"/>
+  <rect x="0" y="0" width="820" height="1.5" fill="url(#glow)"/>
+  <rect x="540" y="40" width="280" height="260" fill="#120e0b" opacity="0.6"/>
+  <rect x="540" y="40" width="1" height="260" fill="#3a2a1c"/>
+</g>
+<rect x="0.5" y="0.5" width="819" height="299" rx="14" fill="none" stroke="#3a2a1c"/>
+<!-- window chrome -->
+<circle cx="22" cy="20" r="5.5" fill="#e0675a"/><circle cx="40" cy="20" r="5.5" fill="#e3b341"/><circle cx="58" cy="20" r="5.5" fill="#6cb36a"/>
+<rect x="84" y="9" width="104" height="31" rx="7" fill="#15110d" stroke="#3a2a1c"/>
+<rect x="85" y="34" width="102" height="7" fill="#15110d"/>
+<text x="102" y="29" font-size="11.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#E0A96D">TS</text>
+<text x="121" y="29" font-size="12" fill="#f0e6da">about.ts</text>
+<text x="798" y="25" font-size="11" fill="#5c4d40" text-anchor="end" letter-spacing="0.5">shihaz.dev</text>
+<!-- code -->
+<g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">
+<text x="30" y="76" font-size="11" fill="#5c4d40" text-anchor="end">1</text>
+<text x="44" y="76" font-size="12.5" xml:space="preserve"><tspan fill="#C87533">const </tspan><tspan fill="#f0e6da">shihaz</tspan><tspan fill="#9a8b7b"> = {</tspan></text>
+<text x="30" y="98" font-size="11" fill="#5c4d40" text-anchor="end">2</text>
+<text x="44" y="98" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">role</tspan><tspan fill="#9a8b7b">:       </tspan><tspan fill="#B8D4A8">"AI Engineer"</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="120" font-size="11" fill="#5c4d40" text-anchor="end">3</text>
+<text x="44" y="120" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">company</tspan><tspan fill="#9a8b7b">:    </tspan><tspan fill="#B8D4A8">"AlchemyX Global"</tspan><tspan fill="#9a8b7b">,</tspan><tspan fill="#5c4d40">  // co-founder &amp; CEO</tspan></text>
+<text x="30" y="142" font-size="11" fill="#5c4d40" text-anchor="end">4</text>
+<text x="44" y="142" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">studying</tspan><tspan fill="#9a8b7b">:   </tspan><tspan fill="#B8D4A8">"BSc (Hons) IT · AI @ SLIIT"</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="164" font-size="11" fill="#5c4d40" text-anchor="end">5</text>
+<text x="44" y="164" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">basedIn</tspan><tspan fill="#9a8b7b">:    </tspan><tspan fill="#B8D4A8">"Colombo, Sri Lanka"</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="186" font-size="11" fill="#5c4d40" text-anchor="end">6</text>
+<text x="44" y="186" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">exploring</tspan><tspan fill="#9a8b7b">:  </tspan><tspan fill="#9a8b7b">[</tspan><tspan fill="#B8D4A8">"agentic RAG"</tspan><tspan fill="#9a8b7b">, </tspan><tspan fill="#B8D4A8">"LLM serving"</tspan><tspan fill="#9a8b7b">, </tspan><tspan fill="#B8D4A8">"evals"</tspan><tspan fill="#9a8b7b">]</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="208" font-size="11" fill="#5c4d40" text-anchor="end">7</text>
+<text x="44" y="208" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">askMeAbout</tspan><tspan fill="#9a8b7b">: </tspan><tspan fill="#9a8b7b">[</tspan><tspan fill="#B8D4A8">"RAG"</tspan><tspan fill="#9a8b7b">, </tspan><tspan fill="#B8D4A8">"WhatsApp bots"</tspan><tspan fill="#9a8b7b">, </tspan><tspan fill="#B8D4A8">"AI products"</tspan><tspan fill="#9a8b7b">]</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="230" font-size="11" fill="#5c4d40" text-anchor="end">8</text>
+<text x="44" y="230" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">  </tspan><tspan fill="#E0A96D">funFact</tspan><tspan fill="#9a8b7b">:    </tspan><tspan fill="#B8D4A8">"runs a company + a batch-rep inbox"</tspan><tspan fill="#9a8b7b">,</tspan></text>
+<text x="30" y="252" font-size="11" fill="#5c4d40" text-anchor="end">9</text>
+<text x="44" y="252" font-size="12.5" xml:space="preserve"><tspan fill="#9a8b7b">};</tspan></text>
+<rect class="cursor" x="62.2" y="240" width="7" height="15" fill="#C87533" opacity="0.9"/>
+</g>
+<!-- right now -->
+<text x="568" y="72" font-size="11" font-weight="700" letter-spacing="1.8" fill="#C87533">RIGHT NOW</text>
+<g transform="translate(581,107)"><rect x="-13" y="-13" width="26" height="26" rx="7" fill="#2a1d13" stroke="#3a2a1c"/><path d="M-4,4 L4,-4 M-1,-4 L4,-4 L4,1" stroke="#E0A96D" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="606" y="106" font-size="12.5" font-weight="600" fill="#f0e6da">Launching Catalyst</text>
+<text x="606" y="122" font-size="11.5" fill="#9a8b7b">AI WhatsApp front desk for tutors</text>
+<g transform="translate(581,159)"><rect x="-13" y="-13" width="26" height="26" rx="7" fill="#2a1d13" stroke="#3a2a1c"/><circle cx="-1" cy="-1" r="3.5" stroke="#E0A96D" stroke-width="1.6" fill="none"/><path d="M1.6,1.6 L4.5,4.5" stroke="#E0A96D" stroke-width="1.6" stroke-linecap="round"/></g>
+<text x="606" y="158" font-size="12.5" font-weight="600" fill="#f0e6da">Researching</text>
+<text x="606" y="174" font-size="11.5" fill="#9a8b7b">retrieval, reranking &amp; evals</text>
+<g transform="translate(581,211)"><rect x="-13" y="-13" width="26" height="26" rx="7" fill="#2a1d13" stroke="#3a2a1c"/><rect x="-4.5" y="-4.5" width="4" height="4" rx="1" fill="#E0A96D"/><rect x="0.5" y="-4.5" width="4" height="4" rx="1" fill="none" stroke="#E0A96D" stroke-width="1.3"/><rect x="-4.5" y="0.5" width="4" height="4" rx="1" fill="none" stroke="#E0A96D" stroke-width="1.3"/><rect x="0.5" y="0.5" width="4" height="4" rx="1" fill="#E0A96D"/></g>
+<text x="606" y="210" font-size="12.5" font-weight="600" fill="#f0e6da">Building</text>
+<text x="606" y="226" font-size="11.5" fill="#9a8b7b">modular owner tools for SMEs</text>
+<g transform="translate(568,262)">
+  <rect width="196" height="24" rx="12" fill="#2a1d13" stroke="#C87533" stroke-opacity="0.5"/>
+  <circle cx="14" cy="12" r="4" fill="#6cb36a"/>
+  <text x="26" y="16.5" font-size="11.5" font-weight="600" fill="#f0e6da">Open to research &amp; collabs</text>
+</g>
+<!-- status bar -->
+<text x="44" y="282" font-size="10.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#5c4d40">TypeScript  ·  UTF-8  ·  Colombo, UTC+5:30</text>
+</svg>
