@@ -187,8 +187,7 @@ ${stat(95, fmt(total), "Contributions", `since ${MON[joined.getUTCMonth()]} ${jo
 <line x1="320" y1="70" x2="320" y2="180" stroke="${C.border}"/>
 ${stat(395, String(longest.len), "Longest streak", range(longest.start, longest.end), 0.4)}
 <line x1="470" y1="56" x2="470" y2="194" stroke="${C.border}"/>
-<text x="${cx}" y="58" font-size="11" fill="${C.muted}">Contributions per week</text>
-<text x="${cx + cw}" y="58" font-size="11" fill="${C.faint}" text-anchor="end">peak ${fmt(max)}</text>
+<text x="${cx}" y="58" font-size="11" fill="${C.muted}">Contributions per week <tspan fill="${C.faint}">· peak ${fmt(max)}</tspan></text>
 <line x1="${cx}" y1="${cy + ch}" x2="${cx + cw}" y2="${cy + ch}" stroke="${C.border}"/>
 <path d="${area}" fill="url(#area)"/>
 <path d="${line}" fill="none" stroke="${C.copper}" stroke-width="2.2" stroke-linecap="round"/>
