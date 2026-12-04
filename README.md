@@ -104,7 +104,7 @@ Got a business process that eats your time? That's exactly what **AlchemyX Globa
 
 <br/>
 
-<a href="mailto:theshihaz6@gmail.com"><img src="https://img.shields.io/badge/Let's%20talk-C87533?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
+<a href="mailto:theshihaz6@gmail.com"><img height="64" src="https://raw.githubusercontent.com/shihaz6/shihaz6/main/assets/lets-talk.svg" alt="Let's talk: email Shihaz" /></a>
 
 </div>
 
