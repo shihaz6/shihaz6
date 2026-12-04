@@ -108,12 +108,9 @@ flowchart LR
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shihaz6&theme=github_dark" alt="Contribution summary" />
+<img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/stats/stats.svg" alt="GitHub activity: contributions, streaks and weekly trend" />
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shihaz6&theme=github_dark" alt="Languages by repository" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shihaz6&theme=github_dark" alt="Languages by commit" />
-
-<img src="https://streak-stats.demolab.com?user=shihaz6&theme=transparent&ring=C87533&fire=C87533&currStreakLabel=C87533&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&border=30363d" alt="Contribution streak" />
+<img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/stats/languages.svg" alt="Most used languages" />
 
 </div>
 
