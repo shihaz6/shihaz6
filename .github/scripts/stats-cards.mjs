@@ -60,16 +60,20 @@ async function fetchData() {
   }
   const langs = {};
   let stars = 0;
+  let langRepos = 0;
   for (const r of u.repos.nodes) {
     stars += r.stargazerCount;
-    for (const e of r.languages.edges) {
-      if (EXCLUDE.includes(e.node.name.toLowerCase())) continue;
-      langs[e.node.name] = (langs[e.node.name] || 0) + e.size;
-    }
+    // each repo counts equally: its languages split one "vote" by code size,
+    // so a few huge files (e.g. notebooks with outputs) can't dominate the card
+    const edges = r.languages.edges.filter((e) => !EXCLUDE.includes(e.node.name.toLowerCase()));
+    const total = edges.reduce((s, e) => s + e.size, 0);
+    if (!total) continue;
+    langRepos++;
+    for (const e of edges) langs[e.node.name] = (langs[e.node.name] || 0) + e.size / total;
   }
   const createdDay = u.createdAt.slice(0, 10);
   const calendar = [...days.entries()].filter(([d]) => d >= createdDay).sort(([a], [b]) => a.localeCompare(b));
-  return { createdAt: u.createdAt, repos: u.allPublic.totalCount, stars, commits, prs, issues, calendar, langs };
+  return { createdAt: u.createdAt, repos: u.allPublic.totalCount, langRepos, stars, commits, prs, issues, calendar, langs };
 }
 
 function mockData() {
@@ -81,7 +85,7 @@ function mockData() {
     calendar.push([t.toISOString().slice(0, 10), Math.random() < 0.25 ? 0 : Math.round(Math.random() * base * 2)]);
   }
   return {
-    createdAt: "2026-07-02T10:00:00Z", repos: 13, stars: 3, commits: 1104, prs: 41, issues: 9, calendar,
+    createdAt: "2026-07-02T10:00:00Z", repos: 13, langRepos: 12, stars: 3, commits: 1104, prs: 41, issues: 9, calendar,
     langs: { TypeScript: 520000, Python: 300000, JavaScript: 70000, "Jupyter Notebook": 60000, Java: 40000, CSS: 20000, HTML: 9000 },
   };
 }
@@ -91,6 +95,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 const fmt = (n) => n.toLocaleString("en-US");
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const short = (d) => { const x = new Date(d + "T00:00:00Z"); return `${MON[x.getUTCMonth()]} ${x.getUTCDate()}`; };
+const plural = (n, w) => `${fmt(n)} ${w}${n === 1 ? "" : "s"}`;
 const range = (a, b) => (!a ? "No streak yet" : a === b ? short(a) : `${short(a)} – ${short(b)}`);
 
 function streaks(cal) {
@@ -189,7 +194,7 @@ ${stat(395, String(longest.len), "Longest streak", range(longest.start, longest.
 <path d="${line}" fill="none" stroke="${C.copper}" stroke-width="2.2" stroke-linecap="round"/>
 ${pts.length ? `<circle cx="${pts.at(-1)[0].toFixed(1)}" cy="${pts.at(-1)[1].toFixed(1)}" r="3.5" fill="${C.copperLight}"/>` : ""}
 ${monthLabels}
-<text x="28" y="${H - 18}" font-size="11" fill="${C.muted}">${fmt(d.commits)} commits  ·  ${fmt(d.prs)} pull requests  ·  ${fmt(d.issues)} issues  ·  ${d.repos} public repos  ·  ${d.stars} stars</text>`;
+<text x="28" y="${H - 18}" font-size="11" fill="${C.muted}">${plural(d.commits, "commit")}  ·  ${plural(d.prs, "pull request")}  ·  ${plural(d.issues, "issue")}  ·  ${plural(d.repos, "public repo")}  ·  ${plural(d.stars, "star")}</text>`;
   return frame(W, H, body);
 }
 
@@ -218,7 +223,7 @@ function languagesCard(d) {
   }).join("");
   const body = `
 <text x="28" y="36" font-size="12" font-weight="600" letter-spacing="1.5" fill="${C.copper}">MOST USED LANGUAGES</text>
-<text x="${W - 28}" y="36" font-size="11" fill="${C.faint}" text-anchor="end">by code size across public repos</text>
+<text x="${W - 28}" y="36" font-size="11" fill="${C.faint}" text-anchor="end">share of ${d.langRepos} public repos</text>
 <clipPath id="bar"><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="5"/></clipPath>
 <rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="5" fill="${C.border}"/>
 <g clip-path="url(#bar)">${segs}</g>
