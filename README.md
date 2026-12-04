@@ -26,34 +26,9 @@
 <!-- ===== ABOUT ===== -->
 ##  About me
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
-```ts
-const shihaz = {
-  role:       ["AI Engineer", "CEO & Co-Founder @ AlchemyX Global"],
-  education:  "BSc (Hons) IT — AI specialisation @ SLIIT",
-  location:   "Colombo, Sri Lanka 🇱🇰",
-  exploring:  ["Agentic RAG", "LLM serving & optimisation", "AI automation"],
-  shipping:   "Catalyst — an AI WhatsApp front desk for tutors",
-  askMeAbout: ["RAG pipelines", "WhatsApp bots", "turning ideas into products"],
-  funFact:    "I run a company and a batch-rep inbox at the same time ",
-};
-```
-
-</td>
-<td width="45%" valign="top">
-
-###  Right now
--  Launching **Catalyst** with AlchemyX Global
--  Going deeper on **retrieval, reranking and evals**
--  Designing modular owner tools for SMEs
--  Open to **research and collabs**
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/main/assets/about.svg" alt="About me: AI Engineer, co-founder and CEO of AlchemyX Global, studying BSc (Hons) IT with an AI specialisation at SLIIT, based in Colombo, Sri Lanka. Exploring agentic RAG, LLM serving and evals. Right now: launching Catalyst, an AI WhatsApp front desk for tutors; researching retrieval, reranking and evals; building modular owner tools for SMEs. Open to research and collaborations." />
+</div>
 
 <!-- ===== TOOLBOX ===== -->
 ##  Toolbox
