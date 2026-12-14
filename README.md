@@ -92,13 +92,15 @@ flowchart LR
 
 </div>
 
-<!-- ===== ASK SHIHAZ ===== -->
-##  Ask my commits
+<!-- ===== ASK MY CODE ===== -->
+##  Ask my code
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-shihaz/ask-shihaz.svg" alt="ask-shihaz: each night an agentic RAG pipeline answers a question about my recent work from my commits: BM25 retrieval, rerank, a cited LLM answer, and validation of every citation." />
+  <a href="https://github.com/shihaz6/shihaz6/issues/new?template=ask.yml"><img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-live/ask-live.svg" alt="ask-my-code: the latest questions visitors asked about my code, answered by an agent from the source" /></a>
+  <br/><br/>
+  <a href="https://github.com/shihaz6/shihaz6/issues/new?template=ask.yml"><img height="44" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-live/ask-button.svg" alt="Ask my code a question" /></a>
   <br/>
-  <sub>Every night a new question about my work runs through a small agentic RAG pipeline over my public commits: BM25 retrieval, rerank, an LLM answer with citations, and a validator that rejects any draft citing a commit it didn't retrieve. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/ask_shihaz.py">Source</a></sub>
+  <sub>Ask anything about how my projects are built. An agent reads the source of my public repos and answers on your issue in about a minute, linking every claim to the exact lines. A validator rejects any draft that cites code it didn't retrieve or names an identifier that isn't in that code. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/ask_my_code.py">How it works</a></sub>
 </div>
 
 <!-- ===== CTA + FOOTER ===== -->
