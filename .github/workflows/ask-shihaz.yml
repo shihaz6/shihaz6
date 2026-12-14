@@ -1,0 +1,37 @@
+name: Ask Shihaz
+
+on:
+  schedule:
+    - cron: "10 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Retrieve, rerank, answer and validate, then render the SVG
+        run: >-
+          python .github/scripts/ask_shihaz.py
+          --user "${{ github.repository_owner }}"
+          --exclude=-X--ERP,odohfewjfkhewkjwnepkjdsnfkjdfkjsfkdsjvoiceksdjsdjasldaskjashfagentskajdlksakjfdsfjsdfdkfs
+          --out dist/ask-shihaz.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+
+      - name: Publish to the ask-shihaz branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: ask-shihaz
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
