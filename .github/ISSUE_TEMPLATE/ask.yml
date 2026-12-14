@@ -1,0 +1,17 @@
+name: Ask my code
+description: Ask a question about Shihaz's code. An AI agent answers from the public source, citing exact lines.
+title: "ask: "
+labels: ["ask"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An agent reads the code in [Shihaz's public repositories](https://github.com/shihaz6?tab=repositories) and replies on this issue in about a minute. Every claim links to the lines it came from, and a validator rejects any draft that cites code it didn't read. It only knows what's in the code, so ask about how things are built.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: One question about the code, up to 400 characters.
+      placeholder: How does RL-Traffic-Control train its PPO policy?
+    validations:
+      required: true
