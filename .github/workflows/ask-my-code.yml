@@ -1,0 +1,68 @@
+name: Ask my code
+
+on:
+  issues:
+    types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      question:
+        description: "Dry run: answer this in the run summary. Leave empty to set up labels and the panel."
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ask-my-code
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.action == 'opened' && (contains(github.event.issue.labels.*.name, 'ask') || startsWith(github.event.issue.title, 'ask:'))) ||
+      (github.event.action == 'labeled' && github.event.label.name == 'hide' && github.event.sender.login == github.repository_owner)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Load the live panel state
+        run: |
+          if git fetch --depth 1 origin ask-live; then
+            git worktree add --detach live FETCH_HEAD
+          else
+            git worktree add --detach live
+            git -C live checkout -q --orphan ask-live
+            git -C live rm -rfq .
+          fi
+
+      - name: Answer the question
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ISSUE: ${{ github.event.issue.number }}
+          QUESTION: ${{ inputs.question }}
+        run: |
+          args="--live live --exclude=-X--ERP,odohfewjfkhewkjwnepkjdsnfkjdfkjsfkdsjvoiceksdjsdjasldaskjashfagentskajdlksakjfdsfjsdfdkfs"
+          if [ -n "$ISSUE" ]; then
+            python .github/scripts/ask_my_code.py $args --issue "$ISSUE"
+          elif [ -n "$QUESTION" ]; then
+            python .github/scripts/ask_my_code.py $args --question "$QUESTION"
+          else
+            python .github/scripts/ask_my_code.py $args
+          fi
+
+      - name: Publish the live panel
+        if: inputs.question == ''
+        run: |
+          cd live
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update the ask-my-code panel"
+          git push -q origin HEAD:ask-live
