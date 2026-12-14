@@ -92,11 +92,13 @@ flowchart LR
 
 </div>
 
-<!-- ===== LEARNING AGENT ===== -->
+<!-- ===== ASK SHIHAZ ===== -->
+##  Ask my commits
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shihaz6/shihaz6/learning-agent/learning-agent.svg" alt="The Learning Agent: a Q-learning agent retrained every night on my contribution graph. It starts exploring at random, then learns a route that collects my most active days." />
+  <img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-shihaz/ask-shihaz.svg" alt="ask-shihaz: each night an agentic RAG pipeline answers a question about my recent work from my commits: BM25 retrieval, rerank, a cited LLM answer, and validation of every citation." />
   <br/>
-  <sub>A real tabular Q-learning agent, retrained every night on my contribution graph: random at episode 1, a learned route by the end. The glow is its value function. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/learning_agent.py">Source</a></sub>
+  <sub>Every night a new question about my work runs through a small agentic RAG pipeline over my public commits: BM25 retrieval, rerank, an LLM answer with citations, and a validator that rejects any draft citing a commit it didn't retrieve. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/ask_shihaz.py">Source</a></sub>
 </div>
 
 <!-- ===== CTA + FOOTER ===== -->
