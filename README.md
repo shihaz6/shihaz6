@@ -92,13 +92,11 @@ flowchart LR
 
 </div>
 
-<!-- ===== SNAKE ===== -->
+<!-- ===== LEARNING AGENT ===== -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shihaz6/shihaz6/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shihaz6/shihaz6/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/shihaz6/shihaz6/output/snake-dark.svg" alt="Snake eating my contribution graph" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/shihaz6/shihaz6/learning-agent/learning-agent.svg" alt="The Learning Agent: a Q-learning agent retrained every night on my contribution graph. It starts exploring at random, then learns a route that collects my most active days." />
+  <br/>
+  <sub>A real tabular Q-learning agent, retrained every night on my contribution graph: random at episode 1, a learned route by the end. The glow is its value function. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/learning_agent.py">Source</a></sub>
 </div>
 
 <!-- ===== CTA + FOOTER ===== -->
