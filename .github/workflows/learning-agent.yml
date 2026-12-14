@@ -1,0 +1,32 @@
+name: Train the learning agent
+
+on:
+  schedule:
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Train the Q-learning agent and render the SVG
+        run: python .github/scripts/learning_agent.py --user "${{ github.repository_owner }}" --out dist/learning-agent.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to the learning-agent branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: learning-agent
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
