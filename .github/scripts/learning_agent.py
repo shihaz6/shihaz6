@@ -176,11 +176,12 @@ class Snapshot:
 
 
 def run_episode(env: ContributionGrid, agent: QAgent, epsilon: float,
-                rng: random.Random, learn: bool = True) -> Snapshot:
+                rng: random.Random, learn: bool = True, stall: int | None = None) -> Snapshot:
     # State = (cell, days collected so far): the reward map changes as days are
     # collected, so the agent needs its progress to stay Markov.
     pos = env.reset()
     path, eaten, total = [pos], {}, 0.0
+    returns = [0.0]          # running return after each step, to cut the episode cleanly
     state = (pos, 0)
     done = False
     while not done:
@@ -195,6 +196,14 @@ def run_episode(env: ContributionGrid, agent: QAgent, epsilon: float,
         pos, state = nxt, next_state
         path.append(pos)
         total += reward
+        returns.append(total)
+        if stall and eaten and len(path) - 1 - max(eaten.values()) > stall:
+            break
+    if stall and eaten:
+        # The learned route is over once nothing new is collected: end the replay at the
+        # last collection rather than showing the agent idling until the step budget runs out.
+        end = max(eaten.values()) + 2
+        path, total = path[: end + 1], returns[min(end, len(returns) - 1)]
     return Snapshot(0, epsilon, path, eaten, total, len(eaten), {})
 
 
@@ -212,7 +221,7 @@ def train(calendar: Calendar, episodes: int, seed: str) -> tuple[list[Snapshot],
             snap.episode, snap.values = episode, agent.value_map()
             snapshots.append(snap)
     # Final checkpoint: the learned policy run greedily, still learning online.
-    final = run_episode(env, agent, 0.0, rng)
+    final = run_episode(env, agent, 0.0, rng, stall=15)
     final.episode, final.values = episodes, agent.value_map()
     snapshots.append(final)
     targets = sum(1 for r in env.reward_of.values() if r > 0)
