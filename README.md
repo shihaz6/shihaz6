@@ -92,15 +92,11 @@ flowchart LR
 
 </div>
 
-<!-- ===== ASK MY CODE ===== -->
-##  Ask my code
-
+<!-- ===== LEARNING AGENT ===== -->
 <div align="center">
-  <a href="https://github.com/shihaz6/shihaz6/issues/new?template=ask.yml"><img width="100%" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-live/ask-live.svg" alt="ask-my-code: the latest questions visitors asked about my code, answered by an agent from the source" /></a>
-  <br/><br/>
-  <a href="https://github.com/shihaz6/shihaz6/issues/new?template=ask.yml"><img height="44" src="https://raw.githubusercontent.com/shihaz6/shihaz6/ask-live/ask-button.svg" alt="Ask my code a question" /></a>
+  <img src="https://raw.githubusercontent.com/shihaz6/shihaz6/learning-agent/learning-agent.svg" alt="The Learning Agent: a Q-learning agent retrained every night on my contribution graph. It starts exploring at random, then learns a route that collects my most active days." />
   <br/>
-  <sub>Ask anything about how my projects are built. An agent reads the source of my public repos and answers on your issue in about a minute, linking every claim to the exact lines. A validator rejects any draft that cites code it didn't retrieve or names an identifier that isn't in that code. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/ask_my_code.py">How it works</a></sub>
+  <sub>A real tabular Q-learning agent, retrained every night on my contribution graph: random at episode 1, a learned route by the end. The glow is its value function. <a href="https://github.com/shihaz6/shihaz6/blob/main/.github/scripts/learning_agent.py">Source</a></sub>
 </div>
 
 <!-- ===== CTA + FOOTER ===== -->
