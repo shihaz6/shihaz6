@@ -118,6 +118,18 @@ class ContributionGrid:
     def cleared(self) -> bool:
         return not self.remaining
 
+    def observe(self) -> tuple:
+        """What the agent sees: the offset to the nearest uncollected day, and which moves are open.
+
+        Being relative to what is left, it never confuses two episodes that collected the
+        same number of days but left different ones behind, and it transfers across the graph.
+        """
+        x, y = self.pos
+        nearest = min(((abs(cx - x) + abs(cy - y), cx - x, cy - y) for cx, cy in self.remaining),
+                      default=(0, 0, 0))[1:]
+        open_moves = tuple((x + dx, y + dy) in self.calendar.cells for dx, dy in ACTIONS)
+        return nearest, open_moves
+
     def step(self, action: int) -> tuple[tuple[int, int], float, bool]:
         dx, dy = ACTIONS[action]
         target = (self.pos[0] + dx, self.pos[1] + dy)
@@ -137,9 +149,13 @@ class ContributionGrid:
 @dataclass
 class QAgent:
     alpha: float = 0.25
-    gamma: float = 0.97
-    # State = (cell, days collected so far) -> one value per action.
+    # Short horizon: the state only describes the nearest day, so rewards far beyond it are
+    # noise to the agent, and chasing them makes it loop instead of finishing.
+    gamma: float = 0.9
+    # State = ContributionGrid.observe() -> one value per action.
     q: dict[tuple, list[float]] = field(default_factory=dict)
+    # Running mean of the state value experienced on each grid cell (drives the glow).
+    cell_values: dict[tuple[int, int], float] = field(default_factory=dict)
 
     def values(self, state) -> list[float]:
         return self.q.setdefault(state, [0.0] * len(ACTIONS))
@@ -156,12 +172,12 @@ class QAgent:
         values = self.values(state)
         values[action] += self.alpha * (target - values[action])
 
+    def track_value(self, pos: tuple[int, int], state, rate: float = 0.05) -> None:
+        old = self.cell_values.get(pos, 0.0)
+        self.cell_values[pos] = old + rate * (max(self.values(state)) - old)
+
     def value_map(self) -> dict[tuple[int, int], float]:
-        """Best state value seen for each grid cell, across progress levels."""
-        best: dict[tuple[int, int], float] = {}
-        for (pos, _progress), values in self.q.items():
-            best[pos] = max(best.get(pos, -math.inf), max(values))
-        return best
+        return dict(self.cell_values)
 
 
 @dataclass
@@ -177,12 +193,10 @@ class Snapshot:
 
 def run_episode(env: ContributionGrid, agent: QAgent, epsilon: float,
                 rng: random.Random, learn: bool = True, stall: int | None = None) -> Snapshot:
-    # State = (cell, days collected so far): the reward map changes as days are
-    # collected, so the agent needs its progress to stay Markov.
     pos = env.reset()
     path, eaten, total = [pos], {}, 0.0
     returns = [0.0]          # running return after each step, to cut the episode cleanly
-    state = (pos, 0)
+    state = env.observe()
     done = False
     while not done:
         before = len(env.remaining)
@@ -190,9 +204,10 @@ def run_episode(env: ContributionGrid, agent: QAgent, epsilon: float,
         nxt, reward, done = env.step(action)
         if len(env.remaining) < before:
             eaten[nxt] = len(path)
-        next_state = (nxt, len(eaten))
+        next_state = env.observe()
         if learn:
             agent.learn(state, action, reward, next_state, done)
+            agent.track_value(pos, state)
         pos, state = nxt, next_state
         path.append(pos)
         total += reward
@@ -209,7 +224,9 @@ def run_episode(env: ContributionGrid, agent: QAgent, epsilon: float,
 
 def train(calendar: Calendar, episodes: int, seed: str) -> tuple[list[Snapshot], int]:
     rng = random.Random(seed)
-    max_steps = calendar.cols * 3 + 80
+    active_days = sum(1 for cell in calendar.cells.values() if cell.count > 0)
+    # Enough steps to finish the route, however busy the year gets.
+    max_steps = max(calendar.cols * 3 + 80, 2 * (active_days + calendar.cols))
     env = ContributionGrid(calendar, max_steps)
     agent = QAgent()
     checkpoints = {1, max(2, episodes // 6)}
@@ -221,11 +238,10 @@ def train(calendar: Calendar, episodes: int, seed: str) -> tuple[list[Snapshot],
             snap.episode, snap.values = episode, agent.value_map()
             snapshots.append(snap)
     # Final checkpoint: the learned policy run greedily, still learning online.
-    final = run_episode(env, agent, 0.0, rng, stall=15)
+    final = run_episode(env, agent, 0.0, rng, stall=calendar.cols + ROWS)
     final.episode, final.values = episodes, agent.value_map()
     snapshots.append(final)
-    targets = sum(1 for r in env.reward_of.values() if r > 0)
-    return snapshots, targets
+    return snapshots, active_days
 
 
 # -------------------------------------------------------------------- render
