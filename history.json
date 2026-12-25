@@ -1,0 +1,548 @@
+[
+ {
+  "night": 1,
+  "date": "2026-12-14",
+  "steps": 1417122,
+  "steps_tonight": 1417122,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 100.3,
+    "queue": 102.0,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.4,
+     "normal": 25.7,
+     "peak": 335.0,
+     "uneven": 23.0
+    }
+   }
+  }
+ },
+ {
+  "night": 2,
+  "date": "2026-12-15",
+  "steps": 3570377,
+  "steps_tonight": 2153255,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 82.8,
+    "queue": 87.3,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.1,
+     "normal": 24.4,
+     "peak": 267.1,
+     "uneven": 22.8
+    }
+   }
+  }
+ },
+ {
+  "night": 3,
+  "date": "2026-12-16",
+  "steps": 5023868,
+  "steps_tonight": 1453491,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 83.0,
+    "queue": 86.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.0,
+     "normal": 24.3,
+     "peak": 268.1,
+     "uneven": 22.7
+    }
+   }
+  }
+ },
+ {
+  "night": 4,
+  "date": "2026-12-17",
+  "steps": 6499361,
+  "steps_tonight": 1475493,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 74.6,
+    "queue": 76.3,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.9,
+     "normal": 24.0,
+     "peak": 234.7,
+     "uneven": 22.8
+    }
+   }
+  }
+ },
+ {
+  "night": 5,
+  "date": "2026-12-17",
+  "steps": 7913734,
+  "steps_tonight": 1414373,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 70.3,
+    "queue": 86.8,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.1,
+     "normal": 24.5,
+     "peak": 216.5,
+     "uneven": 23.1
+    }
+   }
+  }
+ },
+ {
+  "night": 6,
+  "date": "2026-12-18",
+  "steps": 9359623,
+  "steps_tonight": 1445889,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 73.8,
+    "queue": 92.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.9,
+     "normal": 24.6,
+     "peak": 229.6,
+     "uneven": 23.1
+    }
+   }
+  }
+ },
+ {
+  "night": 7,
+  "date": "2026-12-19",
+  "steps": 11433435,
+  "steps_tonight": 2073812,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 68.6,
+    "queue": 80.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.9,
+     "normal": 24.8,
+     "peak": 208.5,
+     "uneven": 23.1
+    }
+   }
+  }
+ },
+ {
+  "night": 8,
+  "date": "2026-12-20",
+  "steps": 13895246,
+  "steps_tonight": 2461811,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 81.9,
+    "queue": 85.4,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.4,
+     "normal": 24.1,
+     "peak": 263.6,
+     "uneven": 22.6
+    }
+   }
+  }
+ },
+ {
+  "night": 9,
+  "date": "2026-12-22",
+  "steps": 15347279,
+  "steps_tonight": 1452033,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 73.7,
+    "queue": 80.8,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.2,
+     "normal": 24.8,
+     "peak": 230.1,
+     "uneven": 22.5
+    }
+   }
+  }
+ },
+ {
+  "night": 10,
+  "date": "2026-12-23",
+  "steps": 17371011,
+  "steps_tonight": 2023732,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 73.7,
+    "queue": 75.3,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.9,
+     "normal": 24.5,
+     "peak": 229.1,
+     "uneven": 23.0
+    }
+   }
+  }
+ },
+ {
+  "night": 11,
+  "date": "2026-12-24",
+  "steps": 20697871,
+  "steps_tonight": 3326860,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 76.5,
+    "queue": 75.3,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.5,
+     "normal": 24.7,
+     "peak": 241.9,
+     "uneven": 22.0
+    }
+   }
+  }
+ },
+ {
+  "night": 12,
+  "date": "2026-12-25",
+  "steps": 22633232,
+  "steps_tonight": 1935361,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 78.3,
+    "queue": 73.3,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 17.8,
+     "normal": 24.4,
+     "peak": 248.0,
+     "uneven": 22.9
+    }
+   }
+  }
+ },
+ {
+  "night": 13,
+  "date": "2026-12-25",
+  "steps": 25147147,
+  "steps_tonight": 2513915,
+  "minutes": 20.0,
+  "eval": {
+   "fixed timer": {
+    "delay": 98.8,
+    "queue": 70.9,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 39.5,
+     "normal": 42.7,
+     "peak": 238.1,
+     "uneven": 74.8
+    }
+   },
+   "max-pressure": {
+    "delay": 136.6,
+    "queue": 127.2,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 16.7,
+     "normal": 26.9,
+     "peak": 478.0,
+     "uneven": 24.8
+    }
+   },
+   "PPO": {
+    "delay": 78.4,
+    "queue": 74.4,
+    "episodes": 120,
+    "by_scenario": {
+     "light": 18.6,
+     "normal": 24.7,
+     "peak": 247.6,
+     "uneven": 22.8
+    }
+   }
+  }
+ }
+]
