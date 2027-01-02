@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15110d"/><stop offset="1" stop-color="#1d1610"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C87533" stop-opacity="0.45"/><stop offset="1" stop-color="#C87533" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0A96D"/><stop offset="1" stop-color="#C87533"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="819" height="229" rx="14" fill="url(#bg)" stroke="#3a2a1c"/>
+
+<text x="28" y="36" font-size="12" font-weight="600" letter-spacing="1.5" fill="#C87533">GITHUB ACTIVITY</text>
+<text x="792" y="36" font-size="11" fill="#5c4d40" text-anchor="end">updated 2 Jan 2027</text>
+<g>
+    <text x="95" y="120" font-size="34" font-weight="700" fill="#f0e6da" text-anchor="middle">4,829</text>
+    <text x="95" y="158" font-size="13" font-weight="600" fill="#f0e6da" text-anchor="middle">Contributions</text>
+    <text x="95" y="176" font-size="11" fill="#9a8b7b" text-anchor="middle">since Jul 2026</text></g>
+<line x1="170" y1="70" x2="170" y2="180" stroke="#3a2a1c"/>
+<g>
+  <circle cx="245" cy="108" r="34" fill="none" stroke="#3a2a1c" stroke-width="6"/>
+  <circle cx="245" cy="108" r="34" fill="none" stroke="url(#ring)" stroke-width="6" stroke-linecap="round"
+    stroke-dasharray="213.6 213.6" transform="rotate(-90 245 108)"/>
+  <text x="245" y="119" font-size="30" font-weight="700" fill="#f0e6da" text-anchor="middle">14</text>
+  <text x="245" y="166" font-size="13" font-weight="600" fill="#C87533" text-anchor="middle">Current streak</text>
+  <text x="245" y="184" font-size="11" fill="#9a8b7b" text-anchor="middle">Dec 19 – Jan 1</text>
+</g>
+<line x1="320" y1="70" x2="320" y2="180" stroke="#3a2a1c"/>
+<g>
+    <text x="395" y="120" font-size="34" font-weight="700" fill="#f0e6da" text-anchor="middle">14</text>
+    <text x="395" y="158" font-size="13" font-weight="600" fill="#f0e6da" text-anchor="middle">Longest streak</text>
+    <text x="395" y="176" font-size="11" fill="#9a8b7b" text-anchor="middle">Dec 19 – Jan 1</text></g>
+<line x1="470" y1="56" x2="470" y2="194" stroke="#3a2a1c"/>
+<text x="500" y="58" font-size="11" fill="#9a8b7b">Contributions per week <tspan fill="#5c4d40">· peak 1,275</tspan></text>
+<line x1="500" y1="174" x2="790" y2="174" stroke="#3a2a1c"/>
+<path d="M500.0,174.0 C501.9,174.0 507.7,174.0 511.6,174.0 C515.5,174.0 519.3,174.0 523.2,174.0 C527.1,174.0 530.9,174.1 534.8,174.0 C538.7,173.9 542.5,173.6 546.4,173.3 C550.3,173.0 554.1,172.3 558.0,172.4 C561.9,172.5 565.7,173.8 569.6,174.0 C573.5,174.2 577.3,174.2 581.2,173.4 C585.1,172.6 588.9,169.1 592.8,169.2 C596.7,169.3 600.5,173.2 604.4,173.9 C608.3,174.7 612.1,173.7 616.0,173.6 C619.9,173.6 623.7,173.7 627.6,173.6 C631.5,173.6 635.3,173.1 639.2,173.1 C643.1,173.2 646.9,173.8 650.8,173.9 C654.7,174.0 658.5,173.9 662.4,173.9 C666.3,173.9 670.1,174.1 674.0,174.0 C677.9,173.9 681.7,173.4 685.6,173.4 C689.5,173.4 693.3,174.6 697.2,174.0 C701.1,173.4 704.9,170.3 708.8,170.0 C712.7,169.7 716.5,179.5 720.4,172.2 C724.3,164.8 728.1,136.3 732.0,125.7 C735.9,115.1 739.7,109.3 743.6,108.6 C747.5,107.9 751.3,122.1 755.2,121.5 C759.1,120.9 762.9,106.4 766.8,105.0 C770.7,103.7 774.5,120.4 778.4,113.2 C782.3,106.0 788.1,70.5 790.0,62.0 L790,174 L500,174 Z" fill="url(#area)"/>
+<path d="M500.0,174.0 C501.9,174.0 507.7,174.0 511.6,174.0 C515.5,174.0 519.3,174.0 523.2,174.0 C527.1,174.0 530.9,174.1 534.8,174.0 C538.7,173.9 542.5,173.6 546.4,173.3 C550.3,173.0 554.1,172.3 558.0,172.4 C561.9,172.5 565.7,173.8 569.6,174.0 C573.5,174.2 577.3,174.2 581.2,173.4 C585.1,172.6 588.9,169.1 592.8,169.2 C596.7,169.3 600.5,173.2 604.4,173.9 C608.3,174.7 612.1,173.7 616.0,173.6 C619.9,173.6 623.7,173.7 627.6,173.6 C631.5,173.6 635.3,173.1 639.2,173.1 C643.1,173.2 646.9,173.8 650.8,173.9 C654.7,174.0 658.5,173.9 662.4,173.9 C666.3,173.9 670.1,174.1 674.0,174.0 C677.9,173.9 681.7,173.4 685.6,173.4 C689.5,173.4 693.3,174.6 697.2,174.0 C701.1,173.4 704.9,170.3 708.8,170.0 C712.7,169.7 716.5,179.5 720.4,172.2 C724.3,164.8 728.1,136.3 732.0,125.7 C735.9,115.1 739.7,109.3 743.6,108.6 C747.5,107.9 751.3,122.1 755.2,121.5 C759.1,120.9 762.9,106.4 766.8,105.0 C770.7,103.7 774.5,120.4 778.4,113.2 C782.3,106.0 788.1,70.5 790.0,62.0" fill="none" stroke="#C87533" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="790.0" cy="62.0" r="3.5" fill="#E0A96D"/>
+<text x="500.0" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Jul</text><text x="546.4" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Aug</text><text x="604.4" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Sep</text><text x="650.8" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Oct</text><text x="697.2" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Nov</text><text x="755.2" y="192" font-size="10" fill="#9a8b7b" text-anchor="middle">Dec</text>
+<text x="28" y="212" font-size="11" fill="#9a8b7b">1,977 commits  ·  10 pull requests  ·  2 issues  ·  15 public repos  ·  2 stars</text>
+</svg>
